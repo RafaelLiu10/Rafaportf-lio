@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafaportifólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU FIXO COM ÂNCORAS -->
+    <header>
+        <h1>Rafaportifólio</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Botão de tema claro/escuro -->
+        <button id="temaBtn">🌙</button>
+    </header>
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Olá! Meu nome é <strong>Rafael Rodrigo da Silva</strong>, tenho 26 anos, sou estagiário e estudante de Ciência de Dados. Gosto sempre de aprender coisas novas e de evoluir na área tecnológica.</p>
+
+        <p>Atualmente estudo inglês para melhorar minha comunicação e ampliar minhas oportunidades profissionais.</p>
+
+        <p>Meus hobbies incluem assistir filmes, viajar pelo Brasil, e jogar videogame nas horas vagas. Busco sempre equilíbrio entre estudo, trabalho e lazer.</p>
+    </section>
+
+    <!-- SEÇÃO FORMAÇÃO -->
+    <section id="formacao">
+        <h2>Formação</h2>
+        <ul>
+            <li><strong>Graduação:</strong> Ciência de Dados (em andamento)</li>
+            <li><strong>Idioma:</strong> Português (nativo), Inglês – nível em aprimoramento</li>
+            <li><strong>Cursos desejados:</strong> Machine Learning, Estatística Aplicada e Python Avançado</li>
+        </ul>
+    </section>
+
+    <!-- SEÇÃO PORTFÓLIO -->
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+        <p>Aqui estão alguns dos meus projetos (exemplo para a atividade):</p>
+        <ul>
+            <li><a href="#">Análise de dados de vendas – Projeto em Python</a></li>
+            <li><a href="#">Dashboard interativo em Power BI</a></li>
+            <li><a href="#">Analise de dados em SQL</a></li>
+        </ul>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <form id="formContato">
+            <!-- Campos obrigatórios -->
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Digite seu email">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <!-- Informações -->
+        <p><strong>Nome:</strong> Rafael Rodrigo da Silva</p>
+        <p><strong>Email:</strong> Rafael.liu@hotmail.com</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
